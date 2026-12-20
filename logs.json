@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-20 22:54:08",
+  "last_updated": "2026-12-20 22:54:11",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-20 22:53:23",
-      "message": "Reprocessing: Introducing GPT-Live-1.2 with full-duplex video"
-    },
     {
       "timestamp": "2026-12-20 22:53:25",
       "message": "[PROCESSING] Analyzing: Introducing GPT-Live-1.2 with full-duplex video..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-20 22:54:08",
       "message": "[PROCESSING] Analyzing: US Senate passes new chip export controls..."
+    },
+    {
+      "timestamp": "2026-12-20 22:54:11",
+      "message": "[SKIP] Irrelevant (AI Filter): US Senate passes new chip export controls"
     }
   ]
 }
