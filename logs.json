@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-20 16:01:54",
+  "last_updated": "2026-12-20 16:01:57",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-20 16:01:06",
-      "message": "Reprocessing: Qodo reviews code 1.5x as fast with 50% fewer tokens"
-    },
     {
       "timestamp": "2026-12-20 16:01:08",
       "message": "[PROCESSING] Analyzing: Qodo reviews code 1.5x as fast with 50% fewer tokens..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-20 16:01:54",
       "message": "[PROCESSING] Analyzing: Mercor acknowledges customers paused projects after security incident..."
+    },
+    {
+      "timestamp": "2026-12-20 16:01:57",
+      "message": "[SKIP] Irrelevant (AI Filter): Mercor acknowledges customers paused projects after security incident"
     }
   ]
 }
