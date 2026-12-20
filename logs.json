@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-20 20:39:43",
+  "last_updated": "2026-12-20 20:39:44",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-20 20:38:54",
-      "message": "[PROCESSING] Analyzing: Quest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)..."
-    },
     {
       "timestamp": "2026-12-20 20:38:57",
       "message": "[SKIP] Irrelevant (AI Filter): Quest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-20 20:39:43",
       "message": "Reprocessing: Building at Cyera Speed"
+    },
+    {
+      "timestamp": "2026-12-20 20:39:44",
+      "message": "[SKIP] Content too short: Building at Cyera Speed..."
     }
   ]
 }
