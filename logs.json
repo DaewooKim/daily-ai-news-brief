@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-20 21:47:53",
+  "last_updated": "2026-12-20 21:47:55",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-20 21:47:07",
-      "message": "Reprocessing: Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)"
-    },
     {
       "timestamp": "2026-12-20 21:47:09",
       "message": "[PROCESSING] Analyzing: Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-20 21:47:53",
       "message": "Reprocessing: Building at Cyera Speed"
+    },
+    {
+      "timestamp": "2026-12-20 21:47:55",
+      "message": "[SKIP] Content too short: Building at Cyera Speed..."
     }
   ]
 }
