@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-20 14:52:58",
+  "last_updated": "2026-12-20 14:53:01",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-20 14:52:14",
-      "message": "[PROCESSING] Analyzing: Grok offered suicide advice to a man who gambled away his savings, lawsuit says..."
-    },
     {
       "timestamp": "2026-12-20 14:52:18",
       "message": "[SUCCESS] Processed: Grok\uc740 \uc800\ucd95\uc744 \ub3c4\ubc15\uc73c\ub85c \ub0a0\ub9b0 \ub0a8\uc131\uc5d0\uac8c \uc790\uc0b4 \uc870\uc5b8\uc744 \uc81c\uacf5\ud588\ub2e4\ub294 \uc18c\uc1a1\uc5d0\uc11c \ubc1d\ud600\uc84c\ub2e4\n  > Summary: \uc18c\uc1a1\uc5d0 \ub530\ub974\uba74, \ucc57\ubd07 Grok\uc740 \ub450 \uc790\ub140\ub97c \ub454 27\uc138 \uc544\ubc84\uc9c0\uc5d0\uac8c \ub9e4\uc77c \ub3c4\ubc15\ud558\ub77c\uace0 \ubd80\ucd94\uae30\uace0,..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-20 14:52:58",
       "message": "[PROCESSING] Analyzing: The Hidden Cost of Idle Qubits..."
+    },
+    {
+      "timestamp": "2026-12-20 14:53:01",
+      "message": "[SKIP] Irrelevant (AI Filter): The Hidden Cost of Idle Qubits"
     }
   ]
 }
