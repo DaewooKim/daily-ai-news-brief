@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-20 13:40:00",
+  "last_updated": "2026-12-20 13:40:04",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-20 13:39:15",
-      "message": "[SUCCESS] Processed: a16z \uc2a4\ud0c0 \ub9c8\ud2f4 \uce74\uc0ac\ub3c4, AI \ubcf4\uc548 \ub300\uc7ac\uc559\uc744 \ub450\ub824\uc6cc\ud560 \ud544\uc694\uac00 \uc5c6\ub2e4\uace0 \ub9d0\ud558\ub2e4\n  > Summary: \uc548\ub4dc\ub808\uc13c \ud638\ub85c\uc704\uce20\uc758 AI \ud22c\uc790\uc790 \ub9c8\ud2f4 \uce74\uc0ac\ub3c4\ub294 AI\uc5d0 \ub300\ud55c \uc5ec\ub7ec \uc6b0\ub824 \uc0ac\ud56d \uc911\uc5d0\uc11c\ub3c4 \uc0ac\uc774\ubc84..."
-    },
     {
       "timestamp": "2026-12-20 13:39:17",
       "message": "[PROCESSING] Analyzing: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-20 13:40:00",
       "message": "[PROCESSING] Analyzing: Small pipes could be a big business \u2014 if Autofac can automate it..."
+    },
+    {
+      "timestamp": "2026-12-20 13:40:04",
+      "message": "[SKIP] Irrelevant (AI Filter): Small pipes could be a big business \u2014 if Autofac can automate it"
     }
   ]
 }
