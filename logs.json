@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-21 03:30:29",
+  "last_updated": "2026-12-21 03:30:32",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-21 03:29:37",
-      "message": "Reprocessing: ASI Powering Implantable Medical Devices with Ultra-low-power ASICs"
-    },
     {
       "timestamp": "2026-12-21 03:29:39",
       "message": "[PROCESSING] Analyzing: ASI Powering Implantable Medical Devices with Ultra-low-power ASICs..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-21 03:30:29",
       "message": "[PROCESSING] Analyzing: Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)..."
+    },
+    {
+      "timestamp": "2026-12-21 03:30:32",
+      "message": "[SKIP] Irrelevant (AI Filter): Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)"
     }
   ]
 }
