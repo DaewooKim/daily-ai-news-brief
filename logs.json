@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-21 05:47:03",
+  "last_updated": "2026-12-21 05:47:05",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-21 05:46:10",
-      "message": "[SUCCESS] Processed: STMicro\uac00 AI\ub97c \uc704\ud55c \uad11\ud559 \uc5f0\uacb0\uc131\uc744 \uc5ec\ub294 \ub370 \uc81c\uc870 \uc804\ubb38\uc131\uc774 \ub3c4\uc6c0\uc774 \ub418\uae30\ub97c \ud76c\ub9dd\ud568\n  > Summary: STMicro\ub294 AI \uac00\uc18d\uae30\uc758 \uacc4\uc0b0 \uc18d\ub3c4\uac00 \ube68\ub77c\uc9c8\uc218\ub85d \ub370\uc774\ud130 \uc13c\ud130 \uc6b4\uc601\uc790\uc5d0\uac8c \ub354 \ud070 \uac00\uce58\ub97c..."
-    },
     {
       "timestamp": "2026-12-21 05:46:12",
       "message": "[PROCESSING] Analyzing: De-Risk Electronics Design with Material Characterization..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-21 05:47:03",
       "message": "[PROCESSING] Analyzing: Sources: Tencent-backed Chinese digital healthcare platform WeDoctor is considering reviving its Hong Kong IPO plans for H2 2027, potentially raising up to $1B (Zoe SL Chan/South China Morning Post)..."
+    },
+    {
+      "timestamp": "2026-12-21 05:47:05",
+      "message": "[SKIP] Irrelevant (AI Filter): Sources: Tencent-backed Chinese digital healthcare platform WeDoctor is considering reviving its Hong Kong IPO plans for H2 2027, potentially raising up to $1B (Zoe SL Chan/South China Morning Post)"
     }
   ]
 }
