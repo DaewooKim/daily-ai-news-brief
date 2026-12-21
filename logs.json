@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-21 17:13:09",
+  "last_updated": "2026-12-21 17:13:11",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-21 17:12:13",
-      "message": "[SKIP] Irrelevant (AI Filter): Instinct will use Amazon's Shopping MCP for product recommendations; Amazon says sponsored product listings may appear in Instinct's recommendations (Jason Del Rey/The Aisle)"
-    },
     {
       "timestamp": "2026-12-21 17:12:15",
       "message": "[PROCESSING] Analyzing: Capital One agrees to acquire Cars.com for ~$993M in cash, paying $17 per share, set to close in Q1 2027; Cars.com serves 24M+ car buyers and sellers per month (Catriona Marangi/CNBC)..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-21 17:13:09",
       "message": "[SUCCESS] Processed: \uc778\ud53c\ub2c8\uc5b8\uacfc \ub808\uc870\ub099, 200mm SiC \uc81c\uc870\ub97c \uc704\ud55c \ud30c\ud2b8\ub108\uc2ed \ud655\ub300\n  > Summary: \uc778\ud53c\ub2c8\uc5b8 \ud14c\ud06c\ub180\ub85c\uc9c0\uc2a4\uc640 \ub808\uc870\ub099\uc774 200mm \uc2e4\ub9ac\ucf58 \uce74\ubc14\uc774\ub4dc(SiC) \uc5d0\ud53c\ud0dd\uc2dc\uc5bc \uc7ac\ub8cc\uc5d0 \ub300\ud55c..."
+    },
+    {
+      "timestamp": "2026-12-21 17:13:11",
+      "message": "Reprocessing: CEA-Leti Demonstrates Hybrid Bonding of GaN RF Transistors on 300mm Wafers"
     }
   ]
 }
