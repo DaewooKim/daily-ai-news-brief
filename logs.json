@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-21 18:25:50",
+  "last_updated": "2026-12-21 18:25:53",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-21 18:25:02",
-      "message": "Reprocessing: The AI factory won\u2019t fit in a robot. What Efinix sees at the edge"
-    },
     {
       "timestamp": "2026-12-21 18:25:04",
       "message": "[SKIP] Content too short: The AI factory won\u2019t fit in a ..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-21 18:25:50",
       "message": "[PROCESSING] Analyzing: Adding custom CodeQL queries to Code Scanning..."
+    },
+    {
+      "timestamp": "2026-12-21 18:25:53",
+      "message": "[SKIP] Irrelevant (AI Filter): Adding custom CodeQL queries to Code Scanning"
     }
   ]
 }
