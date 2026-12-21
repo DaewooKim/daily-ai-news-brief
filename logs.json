@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-21 11:34:16",
+  "last_updated": "2026-12-21 11:34:19",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-21 11:33:37",
-      "message": "[SKIP] Content too short: The AI factory won\u2019t fit in a ..."
-    },
     {
       "timestamp": "2026-12-21 11:33:39",
       "message": "Reprocessing: Mistral announces Nano and Flash, the first two Mistral 5 AI family models"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-21 11:34:16",
       "message": "[PROCESSING] Analyzing: Ubiquiti UniFi Remote KVM Launched..."
+    },
+    {
+      "timestamp": "2026-12-21 11:34:19",
+      "message": "[SKIP] Irrelevant (AI Filter): Ubiquiti UniFi Remote KVM Launched"
     }
   ]
 }
