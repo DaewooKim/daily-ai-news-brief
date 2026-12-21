@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-21 17:10:56",
+  "last_updated": "2026-12-21 17:10:59",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-21 17:10:07",
-      "message": "Reprocessing: Introducing GPT-Live-1.2 with full-duplex video"
-    },
     {
       "timestamp": "2026-12-21 17:10:09",
       "message": "[PROCESSING] Analyzing: Introducing GPT-Live-1.2 with full-duplex video..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-21 17:10:56",
       "message": "[PROCESSING] Analyzing: \u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019..."
+    },
+    {
+      "timestamp": "2026-12-21 17:10:59",
+      "message": "[SKIP] Irrelevant (AI Filter): \u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019"
     }
   ]
 }
