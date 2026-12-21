@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-21 18:20:39",
+  "last_updated": "2026-12-21 18:20:41",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-21 18:19:52",
-      "message": "[SUCCESS] Processed: OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI. Researchers see some blind spots\n  > Summary: \uc624\ud508AI\ub294 '\ud37c\ud50c\ub809\uc11c\ud2f0'\uac00 AI \ubaa8\ub378\uc758 \ub2a5\ub825\uc744 \uc815\ud655\ud558\uac8c \uce21\uc815\ud558\ub294 \ubc29\ubc95\uc774 \ub420 \uc218 \uc788\ub2e4\uace0 \uc0dd\uac01..."
-    },
     {
       "timestamp": "2026-12-21 18:19:54",
       "message": "[PROCESSING] Analyzing: In India, astrology apps have overtaken dating apps, with a boost from AI..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-21 18:20:39",
       "message": "[PROCESSING] Analyzing: The Post-Quantum Era Arrived Early. Is Your Silicon Ready?..."
+    },
+    {
+      "timestamp": "2026-12-21 18:20:41",
+      "message": "[SKIP] Irrelevant (AI Filter): The Post-Quantum Era Arrived Early. Is Your Silicon Ready?"
     }
   ]
 }
