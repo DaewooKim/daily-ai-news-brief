@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-21 22:55:29",
+  "last_updated": "2026-12-21 22:55:31",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-21 22:54:43",
-      "message": "[PROCESSING] Analyzing: Run Any Inference Engine in Its Own Container with a More Modular Dynamo..."
-    },
     {
       "timestamp": "2026-12-21 22:54:47",
       "message": "[SUCCESS] Processed: \uc790\uc2e0\uc758 \ucee8\ud14c\uc774\ub108\uc5d0\uc11c \ubaa8\ub4e0 \ucd94\ub860 \uc5d4\uc9c4 \uc2e4\ud589\ud558\uae30: \ubcf4\ub2e4 \ubaa8\ub4c8\ud654\ub41c \ub2e4\uc774\ub108\ubaa8\ub85c\n  > Summary: vLLM, SGLang \ub610\ub294 NVIDIA TensorRT-LLM\uc5d0\uc11c\uc758 \ucd5c\uc801\ud654\ub294 \ub3d9\uc77c\ud55c GP..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-21 22:55:29",
       "message": "[SUCCESS] Processed: \uc2e4\uc2dc\uac04\uc73c\ub85c \ube44\ub514\uc624\ub97c \uc9c0\uc6d0\ud558\ub294 GPT-Live-1.2 \uc18c\uac1c\n  > Summary: GPT-Live-1.2\ub294 ChatGPT\uc640 OpenAI API\uc5d0 \ud480-\ub4c0\ud50c\ub809\uc2a4 \ube44\ub514\uc624 \uae30\ub2a5\uc744 ..."
+    },
+    {
+      "timestamp": "2026-12-21 22:55:31",
+      "message": "Reprocessing: From better models to faster inference with Etched"
     }
   ]
 }
