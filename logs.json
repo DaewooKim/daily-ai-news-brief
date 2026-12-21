@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-21 05:47:39",
+  "last_updated": "2026-12-21 05:47:41",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-21 05:46:50",
-      "message": "[SUCCESS] Processed: \uc0ac\ud2f0\uc544 \ub098\ub378\ub77c, AI\uac00 \uc0ac\uc774\ubc84 \uacf5\uaca9\uc790\uc640 \ubc29\uc5b4\uc790 \uac04\uc758 \uaca9\ucc28\ub97c \ud655\ub300\ud55c\ub2e4\uace0 \uacbd\uace0\ud558\uba70 \ubc29\uc5b4\uc790\ub97c \uc704\ud55c \uace0\uae09 AI \uc870\uae30 \uc811\uadfc, \ub354 \uc800\ub834\ud55c \uc0ac\uc774\ubc84 \ubaa8\ub378 \ub4f1\uc744 \uc81c\uc548\ud558\ub2e4\n  > Summary: \uc0ac\ud2f0\uc544 \ub098\ub378\ub77c\uac00 AI\uac00 \uc0ac\uc774\ubc84 \uacf5\uaca9\uc790\uc640 \ubc29\uc5b4\uc790 \uac04\uc758 \uaca9\ucc28\ub97c \ub113\ud788\uace0 \uc788\ub2e4\uace0 \uacbd\uace0\ud588\uc2b5\ub2c8\ub2e4. \uadf8..."
-    },
     {
       "timestamp": "2026-12-21 05:46:52",
       "message": "[PROCESSING] Analyzing: Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal)..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-21 05:47:39",
       "message": "[SKIP] Irrelevant (AI Filter): Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)"
+    },
+    {
+      "timestamp": "2026-12-21 05:47:41",
+      "message": "Reprocessing: Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)"
     }
   ]
 }
