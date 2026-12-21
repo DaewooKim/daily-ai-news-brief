@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-21 14:52:14",
+  "last_updated": "2026-12-21 14:52:16",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-21 14:51:19",
-      "message": "Fetching RSS feeds..."
-    },
     {
       "timestamp": "2026-12-21 14:51:30",
       "message": "Found 150 articles within the last 5 days. Starting processing..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-21 14:52:14",
       "message": "[SKIP] Content too short: Oracle Cloud Revenues Finally ..."
+    },
+    {
+      "timestamp": "2026-12-21 14:52:16",
+      "message": "Reprocessing: Run Any Inference Engine in Its Own Container with a More Modular Dynamo"
     }
   ]
 }
