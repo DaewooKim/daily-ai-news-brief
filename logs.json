@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-21 05:50:45",
+  "last_updated": "2026-12-21 05:50:47",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-21 05:50:05",
-      "message": "[SKIP] Content too short: Infinity announces Ignition: a..."
-    },
     {
       "timestamp": "2026-12-21 05:50:07",
       "message": "Reprocessing: Box tightens its integration with Anthropic\u2019s Claude so AI agents can handle more complex work"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-21 05:50:45",
       "message": "[SUCCESS] Processed: \uae30\uc625\uc2dc\uc544, EG8 \uc2dc\ub9ac\uc988\ub85c \uac00\uce58 \ud074\ub77c\uc774\uc5b8\ud2b8 SSD\uc5d0 PCIe 5.0 \ubc0f QLC \ub3c4\uc785\n  > Summary: \uae30\uc625\uc2dc\uc544\uac00 2027\ub144 DRAM \uc5c6\ub294 \uac00\uce58 \ub77c\uc778 NVMe SSD\uc778 EG8 \uc2dc\ub9ac\uc988\uc5d0 PCIe ..."
+    },
+    {
+      "timestamp": "2026-12-21 05:50:47",
+      "message": "[PROCESSING] Analyzing: Adding custom CodeQL queries to Code Scanning..."
     }
   ]
 }
