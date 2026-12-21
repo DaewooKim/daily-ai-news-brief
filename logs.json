@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-21 12:37:07",
+  "last_updated": "2026-12-21 12:37:09",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-21 12:36:21",
-      "message": "[PROCESSING] Analyzing: Run Any Inference Engine in Its Own Container with a More Modular Dynamo..."
-    },
     {
       "timestamp": "2026-12-21 12:36:25",
       "message": "[SUCCESS] Processed: \ubaa8\ub4c8\ud654\ub41c \ub2e4\uc774\ub098\ubaa8\ub85c \ubaa8\ub4e0 \ucd94\ub860 \uc5d4\uc9c4\uc744 \uac1c\ubcc4 \ucee8\ud14c\uc774\ub108\uc5d0\uc11c \uc2e4\ud589\ud558\uae30\n  > Summary: vLLM, SGLang, \ubc0f NVIDIA TensorRT-LLM\uc758 \ucd5c\uc801\ud654\ub294 \ub3d9\uc77c\ud55c GPU\uc5d0..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-21 12:37:07",
       "message": "Reprocessing: Qodo reviews code 1.5x as fast with 50% fewer tokens"
+    },
+    {
+      "timestamp": "2026-12-21 12:37:09",
+      "message": "[PROCESSING] Analyzing: Qodo reviews code 1.5x as fast with 50% fewer tokens..."
     }
   ]
 }
