@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-21 19:35:07",
+  "last_updated": "2026-12-21 19:35:09",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-21 19:34:21",
-      "message": "[SKIP] Content too short: The AI factory won\u2019t fit in a ..."
-    },
     {
       "timestamp": "2026-12-21 19:34:23",
       "message": "Reprocessing: Mistral announces Nano and Flash, the first two Mistral 5 AI family models"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-21 19:35:07",
       "message": "[PROCESSING] Analyzing: Adding custom CodeQL queries to Code Scanning..."
+    },
+    {
+      "timestamp": "2026-12-21 19:35:09",
+      "message": "[SKIP] Irrelevant (AI Filter): Adding custom CodeQL queries to Code Scanning"
     }
   ]
 }
