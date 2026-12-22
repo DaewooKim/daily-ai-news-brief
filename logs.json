@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-22 05:43:48",
+  "last_updated": "2026-12-22 05:43:50",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-22 05:43:05",
-      "message": "[PROCESSING] Analyzing: Coinbase customers\u2019 identity verification data was exposed in a data breach..."
-    },
     {
       "timestamp": "2026-12-22 05:43:08",
       "message": "[SKIP] Irrelevant (AI Filter): Coinbase customers\u2019 identity verification data was exposed in a data breach"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-22 05:43:48",
       "message": "Reprocessing: Mathematical proof discovery with Gemini"
+    },
+    {
+      "timestamp": "2026-12-22 05:43:50",
+      "message": "[SKIP] Content too short: Mathematical proof discovery w..."
     }
   ]
 }
