@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-22 02:23:38",
+  "last_updated": "2026-12-22 02:23:40",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-22 02:22:56",
-      "message": "[PROCESSING] Analyzing: NoMIS Power to Advance 6.5 kV SiC Manufacturing Through PowerAmerica Project..."
-    },
     {
       "timestamp": "2026-12-22 02:23:01",
       "message": "[SUCCESS] Processed: NoMIS Power, PowerAmerica \ud504\ub85c\uc81d\ud2b8\ub97c \ud1b5\ud574 6.5 kV SiC \uc81c\uc870\ub97c \ubc1c\uc804\uc2dc\ud0a4\ub2e4\n  > Summary: NoMIS Power\ub294 PowerAmerica\ub85c\ubd80\ud130 6.5 kV SiC MOSFET \ubc0f J..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-22 02:23:38",
       "message": "Reprocessing: OpenAI\u2019s latest GPT-Ada model makes chip design, physics advances"
+    },
+    {
+      "timestamp": "2026-12-22 02:23:40",
+      "message": "[SKIP] Content too short: OpenAI\u2019s latest GPT-Ada model ..."
     }
   ]
 }
