@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-22 00:04:22",
+  "last_updated": "2026-12-22 00:04:24",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-22 00:03:31",
-      "message": "[PROCESSING] Analyzing: Run Any Inference Engine in Its Own Container with a More Modular Dynamo..."
-    },
     {
       "timestamp": "2026-12-22 00:03:36",
       "message": "[SUCCESS] Processed: \ubaa8\ub4c8\uc2dd \ub2e4\uc774\ub098\ubaa8\ub85c \ubaa8\ub4e0 \ucd94\ub860 \uc5d4\uc9c4\uc744 \uac1c\ubcc4 \ucee8\ud14c\uc774\ub108\uc5d0\uc11c \uc2e4\ud589\ud558\uae30\n  > Summary: vLLM, SGLang \ub610\ub294 NVIDIA TensorRT-LLM\uc758 \ucd5c\uc801\ud654\ub294 \ub3d9\uc77c\ud55c GPU\uac00..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-22 00:04:22",
       "message": "[SUCCESS] Processed: \uc644\uc804 \uc774\uc911 \ube44\ub514\uc624\ub97c \uac16\ucd98 GPT-Live-1.2 \uc18c\uac1c\n  > Summary: GPT-Live-1.2\ub294 ChatGPT\uc640 OpenAI API\uc5d0 \uc644\uc804 \uc774\uc911 \ube44\ub514\uc624 \uae30\ub2a5\uc744 \ucd94..."
+    },
+    {
+      "timestamp": "2026-12-22 00:04:24",
+      "message": "Reprocessing: Qodo reviews code 1.5x as fast with 50% fewer tokens"
     }
   ]
 }
