@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-22 13:45:51",
+  "last_updated": "2026-12-22 13:45:53",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-22 13:45:00",
-      "message": "[PROCESSING] Analyzing: Xbox is down, stopping users from signing in and playing games..."
-    },
     {
       "timestamp": "2026-12-22 13:45:03",
       "message": "[SKIP] Irrelevant (AI Filter): Xbox is down, stopping users from signing in and playing games"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-22 13:45:51",
       "message": "Reprocessing: Oracle Cloud Revenues Finally On Track To Surpass Cloud Capex"
+    },
+    {
+      "timestamp": "2026-12-22 13:45:53",
+      "message": "[SKIP] Content too short: Oracle Cloud Revenues Finally ..."
     }
   ]
 }
