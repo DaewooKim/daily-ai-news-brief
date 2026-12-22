@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-22 11:31:58",
+  "last_updated": "2026-12-22 11:32:01",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-22 11:31:03",
-      "message": "[PROCESSING] Analyzing: ASML says the MATCH Act does not trigger immediate operational changes, but threatens its ability to service tools in China, creating IP and supply chain risks (ASML)..."
-    },
     {
       "timestamp": "2026-12-22 11:31:06",
       "message": "[SKIP] Irrelevant (AI Filter): ASML says the MATCH Act does not trigger immediate operational changes, but threatens its ability to service tools in China, creating IP and supply chain risks (ASML)"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-22 11:31:58",
       "message": "[PROCESSING] Analyzing: Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort..."
+    },
+    {
+      "timestamp": "2026-12-22 11:32:01",
+      "message": "[SKIP] Irrelevant (AI Filter): Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort"
     }
   ]
 }
