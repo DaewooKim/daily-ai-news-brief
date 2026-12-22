@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-22 08:03:24",
+  "last_updated": "2026-12-22 08:03:27",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-22 08:02:35",
-      "message": "Reprocessing: Reflection releases Beam 2.0 Base, an 839B-parameter MoE model, making its weights available only through its Trusted Access Program, citing safety risks (Carl Franzen/VentureBeat)"
-    },
     {
       "timestamp": "2026-12-22 08:02:37",
       "message": "[PROCESSING] Analyzing: Reflection releases Beam 2.0 Base, an 839B-parameter MoE model, making its weights available only through its Trusted Access Program, citing safety risks (Carl Franzen/VentureBeat)..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-22 08:03:24",
       "message": "[PROCESSING] Analyzing: Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort..."
+    },
+    {
+      "timestamp": "2026-12-22 08:03:27",
+      "message": "[SKIP] Irrelevant (AI Filter): Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort"
     }
   ]
 }
