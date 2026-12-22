@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-22 00:03:15",
+  "last_updated": "2026-12-22 00:03:17",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-22 00:02:26",
-      "message": "Found 154 articles within the last 5 days. Starting processing..."
-    },
     {
       "timestamp": "2026-12-22 00:02:26",
       "message": "[PROCESSING] Analyzing: Nvidia scandal propels Congress to crack down on chip exports..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-22 00:03:15",
       "message": "Reprocessing: NetApp Builds Out Lustre Storage As AI, HPC Workload Demands Grow"
+    },
+    {
+      "timestamp": "2026-12-22 00:03:17",
+      "message": "[SKIP] Content too short: NetApp Builds Out Lustre Stora..."
     }
   ]
 }
