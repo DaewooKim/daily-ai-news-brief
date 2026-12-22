@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-22 08:03:04",
+  "last_updated": "2026-12-22 08:03:06",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-22 08:02:16",
-      "message": "[PROCESSING] Analyzing: Analysis: UK financial firms reported 241 material cyber incidents in the first 11 months of 2026, including a record 89 in November, as AI-powered attacks rose (Financial Times)..."
-    },
     {
       "timestamp": "2026-12-22 08:02:20",
       "message": "[SUCCESS] Processed: \ubd84\uc11d: AI \uae30\ubc18 \uacf5\uaca9\uc774 \uc99d\uac00\ud568\uc5d0 \ub530\ub77c 2026\ub144 \ucc98\uc74c 11\uac1c\uc6d4 \ub3d9\uc548 \uc601\uad6d \uae08\uc735 \ud68c\uc0ac\ub4e4\uc774 241\uac74\uc758 \uc911\ub300\ud55c \uc0ac\uc774\ubc84 \uc0ac\uac74\uc744 \ubcf4\uace0\n  > Summary: 2026\ub144 \ucc98\uc74c 11\uac1c\uc6d4 \ub3d9\uc548 \uc601\uad6d \uae08\uc735\ud68c\uc0ac\ub4e4\uc740 241\uac74\uc758 \uc911\ub300\ud55c \uc0ac\uc774\ubc84 \uc0ac\uac74\uc744 \uc2e0\uace0\ud588\uc73c\uba70..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-22 08:03:04",
       "message": "[SKIP] Irrelevant (AI Filter): Elon Musk confirms that X removed view counts from posts in its main feed and plans to remove \"all engagement metrics\" from the feed to reduce \"pixel noise\" (Kevin Dolak/The Hollywood Reporter)"
+    },
+    {
+      "timestamp": "2026-12-22 08:03:06",
+      "message": "Reprocessing: Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)"
     }
   ]
 }
