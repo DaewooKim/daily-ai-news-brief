@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-22 21:55:02",
+  "last_updated": "2026-12-22 21:55:05",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-22 21:54:03",
-      "message": "[PROCESSING] Analyzing: PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery..."
-    },
     {
       "timestamp": "2026-12-22 21:54:08",
       "message": "[SUCCESS] Processed: PCIM \uc544\uc2dc\uc544 \ub274\ub378\ub9ac: AI \ub370\uc774\ud130 \uc13c\ud130\uac00 \ub799 \uc218\uc900 \ubc0f GPU \uc804\ub825 \uacf5\uae09\uc758 \ubcc0\ud654\ub97c \ucd09\ubc1c\ud558\ub2e4\n  > Summary: AI \ub370\uc774\ud130 \uc13c\ud130\ub294 IT \ub799\ub2f9 1 MW\uc5d0 \uac00\uae4c\uc6b4 \uc804\ub825 \uc218\uc694\ub85c \uc778\ud574 \uae30\uc874\uc758 48 V \uc804\ub825 \uc2dc..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-22 21:55:02",
       "message": "[PROCESSING] Analyzing: A judge pauses an NYC law requiring Uber, Amazon, and others to give workers notice before deactivation, finding the companies are likely to win their challenge (Spencer Soper/Bloomberg)..."
+    },
+    {
+      "timestamp": "2026-12-22 21:55:05",
+      "message": "[SKIP] Irrelevant (AI Filter): A judge pauses an NYC law requiring Uber, Amazon, and others to give workers notice before deactivation, finding the companies are likely to win their challenge (Spencer Soper/Bloomberg)"
     }
   ]
 }
