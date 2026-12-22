@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-22 04:36:33",
+  "last_updated": "2026-12-22 04:36:35",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-22 04:35:47",
-      "message": "[PROCESSING] Analyzing: Run Any Inference Engine in Its Own Container with a More Modular Dynamo..."
-    },
     {
       "timestamp": "2026-12-22 04:35:51",
       "message": "[SUCCESS] Processed: \ubaa8\ub4c8\ud654\ub41c \ub2e4\uc774\ub098\ubaa8\ub85c \ubaa8\ub4e0 \ucd94\ub860 \uc5d4\uc9c4\uc744 \uc790\uccb4 \ucee8\ud14c\uc774\ub108\uc5d0\uc11c \uc2e4\ud589\ud558\uae30\n  > Summary: vLLM, SGLang \ub610\ub294 NVIDIA TensorRT-LLM\uc758 \ucd5c\uc801\ud654\ub294 \ub3d9\uc77c\ud55c GPU\uac00..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-22 04:36:33",
       "message": "[SUCCESS] Processed: GPT-Live-1.2 \ud480\ub4c0\ud50c\ub809\uc2a4 \ube44\ub514\uc624 \ub3c4\uc785\n  > Summary: GPT-Live-1.2\ub294 ChatGPT\uc640 OpenAI API\uc5d0 \ud480\ub4c0\ud50c\ub809\uc2a4 \ube44\ub514\uc624 \uae30\ub2a5\uc744 \ucd94..."
+    },
+    {
+      "timestamp": "2026-12-22 04:36:35",
+      "message": "Reprocessing: From better models to faster inference with Etched"
     }
   ]
 }
