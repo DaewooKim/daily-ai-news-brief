@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-22 11:31:03",
+  "last_updated": "2026-12-22 11:31:06",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-22 11:30:03",
-      "message": "[SUCCESS] Processed: \ud53d\ud074, \ud55c\uad6d\uc5d0\uc11c \uac00\uc7a5 \uc778\uae30 \uc788\ub294 AI \ube44\uc11c \uac1c\ubc1c\ud558\ub294 \uc2a4\ud0c0\ud2b8\uc5c5\uc774 7300\ub9cc \ub2ec\ub7ec \uc2dc\ub9ac\uc988 A \ud22c\uc790 \uc720\uce58\n  > Summary: \ud53d\ud074\uc740 \ud55c\uad6d\uc5d0\uc11c \uac00\uc7a5 \uc778\uae30 \uc788\ub294 AI \ube44\uc11c\ub97c \uac1c\ubc1c\ud558\ub294 \uc2a4\ud0c0\ud2b8\uc5c5\uc73c\ub85c, 7300\ub9cc \ub2ec\ub7ec\uc758 \uc2dc\ub9ac..."
-    },
     {
       "timestamp": "2026-12-22 11:30:05",
       "message": "[PROCESSING] Analyzing: Sources: UK officials are exploring collaborations with other countries to build sovereign AI models; PM Andy Burnham called for control over critical models (Financial Times)..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-22 11:31:03",
       "message": "[PROCESSING] Analyzing: ASML says the MATCH Act does not trigger immediate operational changes, but threatens its ability to service tools in China, creating IP and supply chain risks (ASML)..."
+    },
+    {
+      "timestamp": "2026-12-22 11:31:06",
+      "message": "[SKIP] Irrelevant (AI Filter): ASML says the MATCH Act does not trigger immediate operational changes, but threatens its ability to service tools in China, creating IP and supply chain risks (ASML)"
     }
   ]
 }
