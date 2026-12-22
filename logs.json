@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-22 10:21:00",
+  "last_updated": "2026-12-22 10:21:03",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-22 10:20:14",
-      "message": "[SUCCESS] Processed: OpenAI\ub294 \uac15\ub825\ud55c \ucd9c\uc2dc\ub418\uc9c0 \uc54a\uc740 AI \ubaa8\ub378 GPT-Ada\ub97c \uc704\ud55c \ud30c\ud2b8\ub108\ub97c \uc6d0\ud569\ub2c8\ub2e4\n  > Summary: OpenAI\ub294 \uac15\ub825\ud55c \ucd9c\uc2dc\ub418\uc9c0 \uc54a\uc740 \ubaa8\ub378\uc778 GPT-Ada\ub97c \ud14c\uc2a4\ud2b8\ud558\uae30 \uc704\ud574 \ud611\ub825\uc790\ub97c \ubaa8\uc9d1\ud558..."
-    },
     {
       "timestamp": "2026-12-22 10:20:16",
       "message": "[PROCESSING] Analyzing: Earendil releases Pi Roam, an open source agentic operating system..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-22 10:21:00",
       "message": "[PROCESSING] Analyzing: ASML says the MATCH Act does not trigger immediate operational changes, but threatens its ability to service tools in China, creating IP and supply chain risks (ASML)..."
+    },
+    {
+      "timestamp": "2026-12-22 10:21:03",
+      "message": "[SKIP] Irrelevant (AI Filter): ASML says the MATCH Act does not trigger immediate operational changes, but threatens its ability to service tools in China, creating IP and supply chain risks (ASML)"
     }
   ]
 }
