@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 03:39:13",
+  "last_updated": "2026-12-23 03:39:15",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 03:38:36",
-      "message": "[PROCESSING] Analyzing: Case Study: LoRa-Based Search and Rescue System..."
-    },
     {
       "timestamp": "2026-12-23 03:38:39",
       "message": "[SKIP] Irrelevant (AI Filter): Case Study: LoRa-Based Search and Rescue System"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 03:39:13",
       "message": "Reprocessing: Report: Anthropic expects to develop RSI as early as next summer"
+    },
+    {
+      "timestamp": "2026-12-23 03:39:15",
+      "message": "[SKIP] Content too short: Report: Anthropic expects to d..."
     }
   ]
 }
