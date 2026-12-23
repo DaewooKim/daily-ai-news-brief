@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 13:49:36",
+  "last_updated": "2026-12-23 13:49:39",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 13:48:43",
-      "message": "Found 145 articles within the last 5 days. Starting processing..."
-    },
     {
       "timestamp": "2026-12-23 13:48:43",
       "message": "[PROCESSING] Analyzing: I tested five of the latest MacBook Neo competitors \u2014 they\u2019re surprisingly good..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 13:49:36",
       "message": "[PROCESSING] Analyzing: Amazon is now knocking more than 80 percent off select streaming services..."
+    },
+    {
+      "timestamp": "2026-12-23 13:49:39",
+      "message": "[SKIP] Irrelevant (AI Filter): Amazon is now knocking more than 80 percent off select streaming services"
     }
   ]
 }
