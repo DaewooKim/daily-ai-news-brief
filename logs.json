@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 01:20:58",
+  "last_updated": "2026-12-23 01:21:01",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 01:20:08",
-      "message": "[PROCESSING] Analyzing: \u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019..."
-    },
     {
       "timestamp": "2026-12-23 01:20:11",
       "message": "[SKIP] Irrelevant (AI Filter): \u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 01:20:58",
       "message": "[PROCESSING] Analyzing: Bitcoin and Zcash surge after Anthropic published \"rough notes\" on cryptography, including a Claude review of a proposed post-quantum upgrade for Bitcoin (Muyao Shen/Bloomberg)..."
+    },
+    {
+      "timestamp": "2026-12-23 01:21:01",
+      "message": "[SKIP] Irrelevant (AI Filter): Bitcoin and Zcash surge after Anthropic published \"rough notes\" on cryptography, including a Claude review of a proposed post-quantum upgrade for Bitcoin (Muyao Shen/Bloomberg)"
     }
   ]
 }
