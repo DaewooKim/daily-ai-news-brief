@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 17:21:34",
+  "last_updated": "2026-12-23 17:21:39",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 17:20:57",
-      "message": "[SKIP] Content too short: Micro1 acquires AI agent start..."
-    },
     {
       "timestamp": "2026-12-23 17:20:59",
       "message": "Reprocessing: China warns it will oppose new chip export controls after U.S. Senate imposes tighter restrictions"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 17:21:34",
       "message": "[PROCESSING] Analyzing: Fortinet FortiGate FG-30G Review A Lower Cost Firewall..."
+    },
+    {
+      "timestamp": "2026-12-23 17:21:39",
+      "message": "[SKIP] Irrelevant (AI Filter): Fortinet FortiGate FG-30G Review A Lower Cost Firewall"
     }
   ]
 }
