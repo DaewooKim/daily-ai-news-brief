@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 05:53:10",
+  "last_updated": "2026-12-23 05:53:13",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 05:52:22",
-      "message": "Reprocessing: OpenAI is loosening restrictions on its models for cybersecurity pros"
-    },
     {
       "timestamp": "2026-12-23 05:52:23",
       "message": "[PROCESSING] Analyzing: OpenAI is loosening restrictions on its models for cybersecurity pros..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 05:53:10",
       "message": "[PROCESSING] Analyzing: U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures..."
+    },
+    {
+      "timestamp": "2026-12-23 05:53:13",
+      "message": "[SKIP] Irrelevant (AI Filter): U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures"
     }
   ]
 }
