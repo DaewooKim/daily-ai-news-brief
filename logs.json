@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 01:21:03",
+  "last_updated": "2026-12-23 01:21:07",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 01:20:13",
-      "message": "[PROCESSING] Analyzing: Four Giants and a Wedding..."
-    },
     {
       "timestamp": "2026-12-23 01:20:18",
       "message": "[SUCCESS] Processed: \ub124 \uac70\uc778\uacfc \uacb0\ud63c\uc2dd\n  > Summary: \uc774\ubc88 \uc8fc OpenAI\uc640 Anthropic\ub294 \uce69 \ub514\uc790\uc778\uc5d0\uc11c \uac15\ub825\ud55c \uc131\ub2a5\uc744 \ubcf4\uc5ec\uc8fc\ub294 \uc0c8\ub85c\uc6b4 \ubaa8..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 01:21:03",
       "message": "[PROCESSING] Analyzing: Investigation: 35 ex-Flock staff say execs rejected plans to curb police misuse; Flock priced some deals to avoid council votes and helped cities seek grants (Washington Post)..."
+    },
+    {
+      "timestamp": "2026-12-23 01:21:07",
+      "message": "[SKIP] Irrelevant (AI Filter): Investigation: 35 ex-Flock staff say execs rejected plans to curb police misuse; Flock priced some deals to avoid council votes and helped cities seek grants (Washington Post)"
     }
   ]
 }
