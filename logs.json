@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 18:23:43",
+  "last_updated": "2026-12-23 18:23:46",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 18:22:57",
-      "message": "[SUCCESS] Processed: \uc0bc\uc131\uc758 \uc0c8\ub85c\uc6b4 \uc2a4\ud1a0\ube0c\uac00 \ub2f9\uc2e0\uc758 \ub0c4\ube44\ub97c \uac10\uc2dc\ud558\uc5ec \ub118\uce58\uc9c0 \uc54a\ub3c4\ub85d \ud569\ub2c8\ub2e4\n  > Summary: \uc0bc\uc131\uc774 CES 2027\uc5d0\uc11c \ubc1c\ud45c\ud560 \uc0c8 \uc720\ub3c4 \uc870\ub9ac\ud310\uc744 \uc18c\uac1c\ud588\uc2b5\ub2c8\ub2e4. \uc774 \uc870\ub9ac\ud310\uc740 \ub0c4\ube44\uac00 \ub053\ub294..."
-    },
     {
       "timestamp": "2026-12-23 18:22:59",
       "message": "[PROCESSING] Analyzing: 2026, shipped..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 18:23:43",
       "message": "[PROCESSING] Analyzing: Embedding-free topic discovery in Google Shopping..."
+    },
+    {
+      "timestamp": "2026-12-23 18:23:46",
+      "message": "[SKIP] Irrelevant (AI Filter): Embedding-free topic discovery in Google Shopping"
     }
   ]
 }
