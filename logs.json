@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 14:58:15",
+  "last_updated": "2026-12-23 14:58:18",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 14:57:18",
-      "message": "Found 145 articles within the last 5 days. Starting processing..."
-    },
     {
       "timestamp": "2026-12-23 14:57:18",
       "message": "[PROCESSING] Analyzing: Friend\u2019s AI pendant is now $999 per month..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 14:58:15",
       "message": "[PROCESSING] Analyzing: Steam\u2019s Winter Sale is a great chance to grab some of our favorite games of 2026..."
+    },
+    {
+      "timestamp": "2026-12-23 14:58:18",
+      "message": "[SKIP] Irrelevant (AI Filter): Steam\u2019s Winter Sale is a great chance to grab some of our favorite games of 2026"
     }
   ]
 }
