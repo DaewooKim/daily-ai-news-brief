@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 08:08:01",
+  "last_updated": "2026-12-23 08:08:03",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 08:07:04",
-      "message": "Fetching RSS feeds..."
-    },
     {
       "timestamp": "2026-12-23 08:07:15",
       "message": "Found 146 articles within the last 5 days. Starting processing..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 08:08:01",
       "message": "Reprocessing: A Tale Of Three Ethernets"
+    },
+    {
+      "timestamp": "2026-12-23 08:08:03",
+      "message": "[SKIP] Content too short: A Tale Of Three Ethernets..."
     }
   ]
 }
