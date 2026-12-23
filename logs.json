@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 18:28:57",
+  "last_updated": "2026-12-23 18:28:59",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 18:28:18",
-      "message": "[SKIP] Content too short: Micro1 acquires AI agent start..."
-    },
     {
       "timestamp": "2026-12-23 18:28:20",
       "message": "Reprocessing: China warns it will oppose new chip export controls after U.S. Senate imposes tighter restrictions"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 18:28:57",
       "message": "[PROCESSING] Analyzing: TP-Link Systems Inc. is Now Arqorem..."
+    },
+    {
+      "timestamp": "2026-12-23 18:28:59",
+      "message": "[SKIP] Irrelevant (AI Filter): TP-Link Systems Inc. is Now Arqorem"
     }
   ]
 }
