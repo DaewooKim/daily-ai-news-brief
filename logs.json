@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 10:25:23",
+  "last_updated": "2026-12-23 10:25:29",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 10:24:40",
-      "message": "[PROCESSING] Analyzing: Amazon is now knocking more than 80 percent off select streaming services..."
-    },
     {
       "timestamp": "2026-12-23 10:24:43",
       "message": "[SKIP] Irrelevant (AI Filter): Amazon is now knocking more than 80 percent off select streaming services"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 10:25:23",
       "message": "[PROCESSING] Analyzing: Run Any Inference Engine in Its Own Container with a More Modular Dynamo..."
+    },
+    {
+      "timestamp": "2026-12-23 10:25:29",
+      "message": "[SUCCESS] Processed: \ubaa8\ub4c8\ud654\ub41c \ub2e4\uc774\ub108\ubaa8\ub85c \uac01 \uc778\ud37c\ub7f0\uc2a4 \uc5d4\uc9c4\uc744 \uc790\uccb4 \ucee8\ud14c\uc774\ub108\uc5d0\uc11c \uc2e4\ud589\ud558\uae30\n  > Summary: vLLM, SGLang, NVIDIA TensorRT-LLM\uc758 \ucd5c\uc801\ud654\ub294 \ub3d9\uc77c\ud55c GPU\uc5d0\uc11c ..."
     }
   ]
 }
