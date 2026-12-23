@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 11:33:45",
+  "last_updated": "2026-12-23 11:33:48",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 11:33:01",
-      "message": "[PROCESSING] Analyzing: Amazon is now knocking more than 80 percent off select streaming services..."
-    },
     {
       "timestamp": "2026-12-23 11:33:03",
       "message": "[SKIP] Irrelevant (AI Filter): Amazon is now knocking more than 80 percent off select streaming services"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 11:33:45",
       "message": "[PROCESSING] Analyzing: Embedding-free topic discovery in Google Shopping..."
+    },
+    {
+      "timestamp": "2026-12-23 11:33:48",
+      "message": "[SKIP] Irrelevant (AI Filter): Embedding-free topic discovery in Google Shopping"
     }
   ]
 }
