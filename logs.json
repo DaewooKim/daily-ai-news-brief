@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 19:30:52",
+  "last_updated": "2026-12-23 19:30:54",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 19:30:03",
-      "message": "Found 139 articles within the last 5 days. Starting processing..."
-    },
     {
       "timestamp": "2026-12-23 19:30:03",
       "message": "[PROCESSING] Analyzing: The Kobo Libra Colour is a great Kindle alternative that\u2019s $30 off today..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 19:30:52",
       "message": "Reprocessing: Transforming raw NMR spectra into precise molecular structures"
+    },
+    {
+      "timestamp": "2026-12-23 19:30:54",
+      "message": "[SKIP] Content too short: Transforming raw NMR spectra i..."
     }
   ]
 }
