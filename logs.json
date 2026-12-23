@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 22:55:50",
+  "last_updated": "2026-12-23 22:55:53",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 22:54:55",
-      "message": "Reprocessing: 2026 In Review: Faster Design, Harder To Trust"
-    },
     {
       "timestamp": "2026-12-23 22:54:56",
       "message": "[PROCESSING] Analyzing: 2026 In Review: Faster Design, Harder To Trust..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 22:55:50",
       "message": "[PROCESSING] Analyzing: Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort..."
+    },
+    {
+      "timestamp": "2026-12-23 22:55:53",
+      "message": "[SKIP] Irrelevant (AI Filter): Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort"
     }
   ]
 }
