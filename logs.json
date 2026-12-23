@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-23 13:49:32",
+  "last_updated": "2026-12-23 13:49:35",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-23 13:48:32",
-      "message": "Initializing..."
-    },
     {
       "timestamp": "2026-12-23 13:48:32",
       "message": "Fetching RSS feeds..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-23 13:49:32",
       "message": "[PROCESSING] Analyzing: Steam\u2019s Winter Sale is a great chance to grab some of our favorite games of 2026..."
+    },
+    {
+      "timestamp": "2026-12-23 13:49:35",
+      "message": "[SKIP] Irrelevant (AI Filter): Steam\u2019s Winter Sale is a great chance to grab some of our favorite games of 2026"
     }
   ]
 }
