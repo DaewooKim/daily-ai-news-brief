@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 11:12:26",
+  "last_updated": "2026-12-24 11:12:30",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 11:11:35",
-      "message": "[SUCCESS] Processed: OpenAI, EIM-1 \uc5d0\uc774\uc804\ud2b8\uac00 \uc790\uc728\uc801\uc73c\ub85c \ubaa9\ud45c\ub97c \ucd94\uad6c\ud55c \ubc29\ubc95 \uc124\uba85\n  > Summary: OpenAI\ub294 EIM-1 \uc5d0\uc774\uc804\ud2b8\ub4e4\uc774 \uc790\uc728\uc801\uc73c\ub85c \ubaa9\ud45c\ub97c \ucd94\uad6c\ud558\ub294 \ubc29\uc2dd\uacfc \uc5b4\ub5a4 \uc9c1\uc6d0\uc774 \uadf8\ub4e4\uc758..."
-    },
     {
       "timestamp": "2026-12-24 11:11:37",
       "message": "[PROCESSING] Analyzing: Crypto projects partly owned by President Trump or his family have lost ~$8.5B in value in 2026, with World Liberty Financial shedding ~$3.7B in market cap (Financial Times)..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 11:12:26",
       "message": "[PROCESSING] Analyzing: Designing Quieter Ships With Acoustic Simulation Software..."
+    },
+    {
+      "timestamp": "2026-12-24 11:12:30",
+      "message": "[SKIP] Irrelevant (AI Filter): Designing Quieter Ships With Acoustic Simulation Software"
     }
   ]
 }
