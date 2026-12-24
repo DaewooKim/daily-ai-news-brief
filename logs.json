@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 18:57:46",
+  "last_updated": "2026-12-24 18:57:49",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 18:57:00",
-      "message": "[PROCESSING] Analyzing: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model..."
-    },
     {
       "timestamp": "2026-12-24 18:57:04",
       "message": "[SUCCESS] Processed: OpenAI\ub294 \uac15\ub825\ud55c \ubbf8\ubc1c\ud45c AI \ubaa8\ub378 GPT-Ada\uc758 \ud30c\ud2b8\ub108\ub97c \uc6d0\ud569\ub2c8\ub2e4\n  > Summary: OpenAI\ub294 \uac15\ub825\ud55c \ubbf8\ubc1c\ud45c AI \ubaa8\ub378\uc778 GPT-Ada\ub97c \ud14c\uc2a4\ud2b8\ud558\uae30 \uc704\ud574 \ud611\ub825\uc790\ub97c \ubaa8\uc9d1\ud558\uace0..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 18:57:46",
       "message": "[PROCESSING] Analyzing: Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)..."
+    },
+    {
+      "timestamp": "2026-12-24 18:57:49",
+      "message": "[SKIP] Irrelevant (AI Filter): Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)"
     }
   ]
 }
