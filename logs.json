@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 18:56:25",
+  "last_updated": "2026-12-24 18:56:27",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 18:55:40",
-      "message": "Found 142 articles within the last 5 days. Starting processing..."
-    },
     {
       "timestamp": "2026-12-24 18:55:40",
       "message": "[PROCESSING] Analyzing: Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 18:56:25",
       "message": "Reprocessing: Transforming raw NMR spectra into precise molecular structures"
+    },
+    {
+      "timestamp": "2026-12-24 18:56:27",
+      "message": "[SKIP] Content too short: Transforming raw NMR spectra i..."
     }
   ]
 }
