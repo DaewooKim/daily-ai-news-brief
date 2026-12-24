@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 12:17:53",
+  "last_updated": "2026-12-24 12:17:56",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 12:17:04",
-      "message": "[SUCCESS] Processed: Kubernetes\uc5d0\uc11c\uc758 AI\n  > Summary: AI \uc560\ud50c\ub9ac\ucf00\uc774\uc158\uc774 \ud504\ub85c\ub355\uc158 \uc791\uc5c5 \ubd80\ud558\ub85c \uc804\ud658\ub41c \ud6c4, \uc774\ub97c \uc5b4\ub5bb\uac8c \ubcf4\ud638\ud560 \uc218 \uc788\ub294\uc9c0\uc5d0 \ub300\ud55c..."
-    },
     {
       "timestamp": "2026-12-24 12:17:05",
       "message": "Reprocessing: Transforming raw NMR spectra into precise molecular structures"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 12:17:53",
       "message": "[PROCESSING] Analyzing: Spain\u2019s Tech Investment Chief Outlines a Photonics Strategy..."
+    },
+    {
+      "timestamp": "2026-12-24 12:17:56",
+      "message": "[SKIP] Irrelevant (AI Filter): Spain\u2019s Tech Investment Chief Outlines a Photonics Strategy"
     }
   ]
 }
