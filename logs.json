@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 06:42:40",
+  "last_updated": "2026-12-24 06:42:42",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 06:41:54",
-      "message": "[SUCCESS] Processed: OpenAI\ub294 \uc0ac\uc774\ubc84 \ubcf4\uc548 \uc804\ubb38\uac00\ub97c \uc704\ud574 \ubaa8\ub378\uc758 \uc81c\ud55c\uc744 \uc644\ud654\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4\n  > Summary: OpenAI\ub294 \uae30\uc5c5\uc758 \ubd88\ub9cc\uc5d0 \uc9c1\uba74\ud558\uc5ec \uc2dc\uc2a4\ud15c\uc744 \ub354 \ube60\ub974\uac8c \ud328\uce58\ud560 \uc218 \uc788\ub3c4\ub85d \ub3d5\uae30 \uc704\ud55c \uc0c8\ub85c..."
-    },
     {
       "timestamp": "2026-12-24 06:41:55",
       "message": "Reprocessing: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 06:42:40",
       "message": "[PROCESSING] Analyzing: Crypto projects partly owned by President Trump or his family have lost ~$8.5B in value this year, with World Liberty Financial shedding ~$3.7B in market cap (Financial Times)..."
+    },
+    {
+      "timestamp": "2026-12-24 06:42:42",
+      "message": "[SKIP] Irrelevant (AI Filter): Crypto projects partly owned by President Trump or his family have lost ~$8.5B in value this year, with World Liberty Financial shedding ~$3.7B in market cap (Financial Times)"
     }
   ]
 }
