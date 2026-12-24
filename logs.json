@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 10:03:49",
+  "last_updated": "2026-12-24 10:03:52",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 10:03:02",
-      "message": "[SUCCESS] Processed: Kubernetes\uc5d0\uc11c\uc758 AI\n  > Summary: AI \uc560\ud50c\ub9ac\ucf00\uc774\uc158\uc774 \ud504\ub85c\ub355\uc158 \uc6cc\ud06c\ub85c\ub4dc\uac00 \ub418\uc5c8\uc744 \ub54c, \uc774\ub97c \uc5b4\ub5bb\uac8c \ubcf4\ud638\ud560 \uc218 \uc788\uc744\uae4c\uc694? \uc774 ..."
-    },
     {
       "timestamp": "2026-12-24 10:03:04",
       "message": "Reprocessing: Transforming raw NMR spectra into precise molecular structures"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 10:03:49",
       "message": "[PROCESSING] Analyzing: Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia..."
+    },
+    {
+      "timestamp": "2026-12-24 10:03:52",
+      "message": "[SKIP] Irrelevant (AI Filter): Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
     }
   ]
 }
