@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 20:07:27",
+  "last_updated": "2026-12-24 20:07:30",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 20:06:50",
-      "message": "[SKIP] Content too short: Report: Anthropic expects to d..."
-    },
     {
       "timestamp": "2026-12-24 20:06:52",
       "message": "Reprocessing: Moonshot launches Kimi K3.2 Flash, the company\u2019s first small model for everyday work"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 20:07:27",
       "message": "[PROCESSING] Analyzing: TP-Link Systems Inc. is Now Arqorem..."
+    },
+    {
+      "timestamp": "2026-12-24 20:07:30",
+      "message": "[SKIP] Irrelevant (AI Filter): TP-Link Systems Inc. is Now Arqorem"
     }
   ]
 }
