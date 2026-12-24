@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 23:26:27",
+  "last_updated": "2026-12-24 23:26:30",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 23:25:50",
-      "message": "[SKIP] Content too short: Three insights you might have ..."
-    },
     {
       "timestamp": "2026-12-24 23:25:52",
       "message": "Reprocessing: Claude Code creator says AI coding tools are nearing \u2018software singularity\u2019"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 23:26:27",
       "message": "[PROCESSING] Analyzing: TP-Link Systems Inc. is Now Arqorem..."
+    },
+    {
+      "timestamp": "2026-12-24 23:26:30",
+      "message": "[SKIP] Irrelevant (AI Filter): TP-Link Systems Inc. is Now Arqorem"
     }
   ]
 }
