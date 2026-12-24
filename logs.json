@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 12:19:27",
+  "last_updated": "2026-12-24 12:19:30",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 12:18:32",
-      "message": "[SUCCESS] Processed: OpenAI \uc9d1\uacc4 \ub2a5\ub825 \uc9c0\ud45c(ECI) \uc5c5\ub370\uc774\ud2b8, 2025\ub144 ~9\uc810\uc5d0\uc11c 2026\ub144 22\uc810\uc73c\ub85c \uc99d\uac00\n  > Summary: OpenAI\ub294 \ub0b4\ubd80 \ubaa8\ub378 7\uac1c\ub97c \ucd94\uac00\ud558\uc5ec \uc9d1\uacc4 \ub2a5\ub825 \uc9c0\ud45c(ECI)\ub97c \uc5c5\ub370\uc774\ud2b8\ud588\uc2b5\ub2c8\ub2e4. 20..."
-    },
     {
       "timestamp": "2026-12-24 12:18:34",
       "message": "[PROCESSING] Analyzing: Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 12:19:27",
       "message": "[PROCESSING] Analyzing: A \u201cSecond Skin\u201d That Changes Color on Command: Ultrathin Display Stretches, Bends and Breathes..."
+    },
+    {
+      "timestamp": "2026-12-24 12:19:30",
+      "message": "[SKIP] Irrelevant (AI Filter): A \u201cSecond Skin\u201d That Changes Color on Command: Ultrathin Display Stretches, Bends and Breathes"
     }
   ]
 }
