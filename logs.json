@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 06:41:22",
+  "last_updated": "2026-12-24 06:41:24",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 06:40:39",
-      "message": "Found 141 articles within the last 5 days. Starting processing..."
-    },
     {
       "timestamp": "2026-12-24 06:40:39",
       "message": "[PROCESSING] Analyzing: SpaceX says it deliberately slowed Starlink in Ukraine \u2018to prevent misuse\u2019..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 06:41:22",
       "message": "Reprocessing: Transforming raw NMR spectra into precise molecular structures"
+    },
+    {
+      "timestamp": "2026-12-24 06:41:24",
+      "message": "[SKIP] Content too short: Transforming raw NMR spectra i..."
     }
   ]
 }
