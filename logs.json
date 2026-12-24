@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 00:05:05",
+  "last_updated": "2026-12-24 00:05:08",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 00:04:28",
-      "message": "[SKIP] Content too short: AutoInference outlines plan to..."
-    },
     {
       "timestamp": "2026-12-24 00:04:30",
       "message": "Reprocessing: Post-quantum cryptography needs an AI stress test, Forcepoint X-Labs report argues"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 00:05:05",
       "message": "[PROCESSING] Analyzing: TP-Link Systems Inc. is Now Arqorem..."
+    },
+    {
+      "timestamp": "2026-12-24 00:05:08",
+      "message": "[SKIP] Irrelevant (AI Filter): TP-Link Systems Inc. is Now Arqorem"
     }
   ]
 }
