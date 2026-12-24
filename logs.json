@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 14:32:52",
+  "last_updated": "2026-12-24 14:32:55",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 14:32:02",
-      "message": "[SUCCESS] Processed: OpenAI\uc758 \uc9d1\uacc4 \ub2a5\ub825 \uc9c0\ud45c(ECI)\uac00 2026\ub144\uc5d0 22\uc810 \ud5a5\uc0c1\ub41c \ub0b4\ubd80 \ubaa8\ub378 7\uac1c\ub97c \ucd94\uac00\ud558\uc5ec \uc5c5\ub370\uc774\ud2b8\ub418\uc5c8\uc2b5\ub2c8\ub2e4.\n  > Summary: OpenAI\ub294 \uc9d1\uacc4 \ub2a5\ub825 \uc9c0\ud45c(ECI)\ub97c \uc5c5\ub370\uc774\ud2b8\ud558\uc5ec 2026\ub144\uc5d0\ub294 \uc57d 9\uc810\uc5d0\uc11c 22\uc810\uc73c\ub85c..."
-    },
     {
       "timestamp": "2026-12-24 14:32:04",
       "message": "Reprocessing: OpenAI details how EIM-1 agents pursued their own goals and says an employee's encouragement of some of their actions complicates its assessment of the incident (OpenAI)"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 14:32:52",
       "message": "[PROCESSING] Analyzing: Toray and AEMC Establish Semiconductor Materials Joint Venture..."
+    },
+    {
+      "timestamp": "2026-12-24 14:32:55",
+      "message": "[SKIP] Irrelevant (AI Filter): Toray and AEMC Establish Semiconductor Materials Joint Venture"
     }
   ]
 }
