@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 18:58:28",
+  "last_updated": "2026-12-24 18:58:31",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 18:57:39",
-      "message": "[SUCCESS] Processed: PJM \uacbd\ub9e4, \ub370\uc774\ud130 \uc13c\ud130 \uc218\uc694 \uc99d\uac00\ub85c \ud544\uc694\ud55c \uc804\ub825\ubcf4\ub2e4 16.3 GW \ubd80\uc871\n  > Summary: PJM\uc758 \ucd5c\uc2e0 \uc6a9\ub7c9 \uacbd\ub9e4\ub294 \ub370\uc774\ud130 \uc13c\ud130 \uac1c\ubc1c\uc790\ub4e4\uc774 \uc804\ub825\uc744 \ud655\ubcf4\ud558\ub294 \ub370 \uc9c1\uba74\ud55c \uc5b4\ub824\uc6c0\uc744 \uac15\uc870..."
-    },
     {
       "timestamp": "2026-12-24 18:57:41",
       "message": "[PROCESSING] Analyzing: President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it \"can cause lots of problems\" (NBC News)..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 18:58:28",
       "message": "[PROCESSING] Analyzing: Toray and AEMC Establish Semiconductor Materials Joint Venture..."
+    },
+    {
+      "timestamp": "2026-12-24 18:58:31",
+      "message": "[SKIP] Irrelevant (AI Filter): Toray and AEMC Establish Semiconductor Materials Joint Venture"
     }
   ]
 }
