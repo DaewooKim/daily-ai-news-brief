@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 12:16:58",
+  "last_updated": "2026-12-24 12:17:00",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 12:16:10",
-      "message": "[PROCESSING] Analyzing: The FCC is retroactively banning \u2018DJI white-label\u2019 products..."
-    },
     {
       "timestamp": "2026-12-24 12:16:13",
       "message": "[SKIP] Irrelevant (AI Filter): The FCC is retroactively banning \u2018DJI white-label\u2019 products"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 12:16:58",
       "message": "Reprocessing: AI on Kubernetes"
+    },
+    {
+      "timestamp": "2026-12-24 12:17:00",
+      "message": "[PROCESSING] Analyzing: AI on Kubernetes..."
     }
   ]
 }
