@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-24 00:03:06",
+  "last_updated": "2026-12-24 00:03:08",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-24 00:02:12",
-      "message": "[SUCCESS] Processed: 2026\ub144 \ud68c\uace0: \ub354 \ube60\ub978 \uc124\uacc4, \ub354 \uc2e0\ub8b0\ud558\uae30 \uc5b4\ub824\uc6c0\n  > Summary: 2026\ub144\uc5d0\ub294 AI\uac00 \uc5d4\uc9c0\ub2c8\uc5b4\ub9c1 \uc6cc\ud06c\ud50c\ub85c\uc6b0\uc758 \ud575\uc2ec \ucc38\uc5ec\uc790\ub85c \uc790\ub9ac\uc7a1\uc73c\uba74\uc11c, \uc2e0\ub8b0\uc131\uacfc \ubcf4\uc548\uc774 ..."
-    },
     {
       "timestamp": "2026-12-24 00:02:14",
       "message": "Reprocessing: AI Interconnect: Scale-Up Vs. Scale-Out Explained"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-24 00:03:06",
       "message": "[PROCESSING] Analyzing: Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort..."
+    },
+    {
+      "timestamp": "2026-12-24 00:03:08",
+      "message": "[SKIP] Irrelevant (AI Filter): Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort"
     }
   ]
 }
