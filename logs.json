@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-25 10:24:28",
+  "last_updated": "2026-12-25 10:24:31",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-25 10:23:40",
-      "message": "Reprocessing: OpenAI is loosening restrictions on its models for cybersecurity pros"
-    },
     {
       "timestamp": "2026-12-25 10:23:42",
       "message": "[PROCESSING] Analyzing: OpenAI is loosening restrictions on its models for cybersecurity pros..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-25 10:24:28",
       "message": "[PROCESSING] Analyzing: Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)..."
+    },
+    {
+      "timestamp": "2026-12-25 10:24:31",
+      "message": "[SKIP] Irrelevant (AI Filter): Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)"
     }
   ]
 }
