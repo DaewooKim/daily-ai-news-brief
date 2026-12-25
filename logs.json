@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-25 11:31:52",
+  "last_updated": "2026-12-25 11:31:55",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-25 11:31:05",
-      "message": "[PROCESSING] Analyzing: Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)..."
-    },
     {
       "timestamp": "2026-12-25 11:31:08",
       "message": "[SKIP] Irrelevant (AI Filter): Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-25 11:31:52",
       "message": "[PROCESSING] Analyzing: Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort..."
+    },
+    {
+      "timestamp": "2026-12-25 11:31:55",
+      "message": "[SKIP] Irrelevant (AI Filter): Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort"
     }
   ]
 }
