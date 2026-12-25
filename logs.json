@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-25 08:12:26",
+  "last_updated": "2026-12-25 08:12:29",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-25 08:11:41",
-      "message": "[SUCCESS] Processed: OpenAI\ub294 \uac15\ub825\ud55c \ubbf8\ucd9c\uc2dc AI \ubaa8\ub378 GPT-Ada\ub97c \uc704\ud55c \ud30c\ud2b8\ub108\ub97c \uc6d0\ud569\ub2c8\ub2e4\n  > Summary: OpenAI\ub294 \uac15\ub825\ud55c \ubbf8\ucd9c\uc2dc \ubaa8\ub378 GPT-Ada\ub97c \ud14c\uc2a4\ud2b8\ud560 \ud611\ub825\uc790\ub97c \ubaa8\uc9d1\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uc774..."
-    },
     {
       "timestamp": "2026-12-25 08:11:43",
       "message": "[PROCESSING] Analyzing: What Do You Want to Build This Holiday?..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-25 08:12:26",
       "message": "[PROCESSING] Analyzing: The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)..."
+    },
+    {
+      "timestamp": "2026-12-25 08:12:29",
+      "message": "[SKIP] Irrelevant (AI Filter): The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)"
     }
   ]
 }
