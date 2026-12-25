@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-25 12:35:36",
+  "last_updated": "2026-12-25 12:35:38",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-25 12:34:47",
-      "message": "Fetching RSS feeds..."
-    },
     {
       "timestamp": "2026-12-25 12:34:58",
       "message": "Found 143 articles within the last 5 days. Starting processing..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-25 12:35:36",
       "message": "[SKIP] Content too short: Transforming raw NMR spectra i..."
+    },
+    {
+      "timestamp": "2026-12-25 12:35:38",
+      "message": "Reprocessing: A Sonnet for Another Machine"
     }
   ]
 }
