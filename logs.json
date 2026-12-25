@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-25 21:26:20",
+  "last_updated": "2026-12-25 21:26:23",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-25 21:25:36",
-      "message": "Reprocessing: Transforming raw NMR spectra into precise molecular structures"
-    },
     {
       "timestamp": "2026-12-25 21:25:37",
       "message": "[SKIP] Content too short: Transforming raw NMR spectra i..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-25 21:26:20",
       "message": "[PROCESSING] Analyzing: Vicfuse at electronica 2026: Powering the Future of Circuit Protection..."
+    },
+    {
+      "timestamp": "2026-12-25 21:26:23",
+      "message": "[SKIP] Irrelevant (AI Filter): Vicfuse at electronica 2026: Powering the Future of Circuit Protection"
     }
   ]
 }
