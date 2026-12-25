@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-25 06:00:55",
+  "last_updated": "2026-12-25 06:00:59",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-25 06:00:03",
-      "message": "[SUCCESS] Processed: METR\uc758 Ajeya Cotra, \uc778\uacf5\uc9c0\ub2a5 \uc0b0\uc5c5\uc774 \ud3c9\uac00\ubcf4\ub2e4 \ub354 \ube60\ub974\uac8c \uc704\ud5d8\uc744 \uc0dd\uc0b0\ud558\uace0 \uc788\ub2e4\uace0 \ubc18\uc601\ud558\ub2e4 (Ajeya Cotra/@ajeya_cotra)\n  > Summary: Ajeya Cotra\ub294 METR\uc5d0\uc11c Anthropic \uc815\ub82c \ud3c9\uac00 \ubcf4\uace0\uc11c \uc791\uc131\uc744 \ud68c\uace0\ud558\uba70 \uc778..."
-    },
     {
       "timestamp": "2026-12-25 06:00:05",
       "message": "[PROCESSING] Analyzing: The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-25 06:00:55",
       "message": "[PROCESSING] Analyzing: Toray and AEMC Establish Semiconductor Materials Joint Venture..."
+    },
+    {
+      "timestamp": "2026-12-25 06:00:59",
+      "message": "[SKIP] Irrelevant (AI Filter): Toray and AEMC Establish Semiconductor Materials Joint Venture"
     }
   ]
 }
