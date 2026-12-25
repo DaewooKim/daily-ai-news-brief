@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-25 08:12:29",
+  "last_updated": "2026-12-25 08:12:31",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-25 08:11:43",
-      "message": "[PROCESSING] Analyzing: What Do You Want to Build This Holiday?..."
-    },
     {
       "timestamp": "2026-12-25 08:11:46",
       "message": "[SKIP] Irrelevant (AI Filter): What Do You Want to Build This Holiday?"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-25 08:12:29",
       "message": "[SKIP] Irrelevant (AI Filter): The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)"
+    },
+    {
+      "timestamp": "2026-12-25 08:12:31",
+      "message": "[PROCESSING] Analyzing: Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)..."
     }
   ]
 }
