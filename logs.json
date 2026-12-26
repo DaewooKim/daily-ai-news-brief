@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-26 05:10:47",
+  "last_updated": "2026-12-26 05:10:50",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-26 05:09:53",
-      "message": "[PROCESSING] Analyzing: AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)..."
-    },
     {
       "timestamp": "2026-12-26 05:09:58",
       "message": "[SUCCESS] Processed: AI \ub179\uc74c \uae30\uae30 \uc81c\uc870\uc5c5\uccb4 Plaud, Vertex \ubc0f Carbide\ub97c \ud3ec\ud568\ud55c \ud22c\uc790\uc790\ub85c\ubd80\ud130 7,300\ub9cc \ub2ec\ub7ec \uc2dc\ub9ac\uc988 A \uc790\uae08 \uc870\ub2ec, 10\uc5b5 \ub2ec\ub7ec \uac00\uce58 \ud3c9\uac00\n  > Summary: AI \ub179\uc74c \uae30\uae30 \uc81c\uc870\uc5c5\uccb4\uc778 Plaud\uac00 Vertex\uc640 Carbide\ub97c \ud3ec\ud568\ud55c \ud22c\uc790\uc790\ub4e4\ub85c\ubd80\ud130..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-26 05:10:47",
       "message": "[PROCESSING] Analyzing: Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort..."
+    },
+    {
+      "timestamp": "2026-12-26 05:10:50",
+      "message": "[SKIP] Irrelevant (AI Filter): Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort"
     }
   ]
 }
