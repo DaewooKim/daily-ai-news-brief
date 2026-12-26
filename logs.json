@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-26 23:51:21",
+  "last_updated": "2026-12-26 23:51:23",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-26 23:50:39",
-      "message": "Found 121 articles within the last 5 days. Starting processing..."
-    },
     {
       "timestamp": "2026-12-26 23:50:39",
       "message": "[PROCESSING] Analyzing: One company says Congress just gave it a green light for deep-sea mining..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-26 23:51:21",
       "message": "Reprocessing: Transforming raw NMR spectra into precise molecular structures"
+    },
+    {
+      "timestamp": "2026-12-26 23:51:23",
+      "message": "[SKIP] Content too short: Transforming raw NMR spectra i..."
     }
   ]
 }
