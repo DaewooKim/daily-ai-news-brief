@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-26 09:35:49",
+  "last_updated": "2026-12-26 09:35:52",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-26 09:35:00",
-      "message": "Reprocessing: 2026 In Review: Faster Design, Harder To Trust"
-    },
     {
       "timestamp": "2026-12-26 09:35:02",
       "message": "[PROCESSING] Analyzing: 2026 In Review: Faster Design, Harder To Trust..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-26 09:35:49",
       "message": "[PROCESSING] Analyzing: Case Study: LoRa-Based Search and Rescue System..."
+    },
+    {
+      "timestamp": "2026-12-26 09:35:52",
+      "message": "[SKIP] Irrelevant (AI Filter): Case Study: LoRa-Based Search and Rescue System"
     }
   ]
 }
