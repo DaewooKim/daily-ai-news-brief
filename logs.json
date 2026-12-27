@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-27 06:26:09",
+  "last_updated": "2026-12-27 06:26:12",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-27 06:25:22",
-      "message": "[SUCCESS] Processed: SK hynix, \uc0bc\uc131\uacfc\uc758 \uacbd\uc7c1 \uc2ec\ud654 \uc18d\uc5d0 \ucc28\uc138\ub300 HBM\uc744 \uc608\uc0c1\ubcf4\ub2e4 \uc55e\uc11c \uc591\uc0b0 \uc2dc\uc791\n  > Summary: SK hynix\uac00 \uc0bc\uc131\uacfc\uc758 \uacbd\uc7c1\uc774 \uaca9\ud654\ub418\ub294 \uac00\uc6b4\ub370 32GB \uc6a9\ub7c9\uc758 8\uce35 HBM4E \ucc28\uc138\ub300 ..."
-    },
     {
       "timestamp": "2026-12-27 06:25:24",
       "message": "[PROCESSING] Analyzing: A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-27 06:26:09",
       "message": "[PROCESSING] Analyzing: Toray and AEMC Establish Semiconductor Materials Joint Venture..."
+    },
+    {
+      "timestamp": "2026-12-27 06:26:12",
+      "message": "[SKIP] Irrelevant (AI Filter): Toray and AEMC Establish Semiconductor Materials Joint Venture"
     }
   ]
 }
