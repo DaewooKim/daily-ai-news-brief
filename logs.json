@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-27 20:32:55",
+  "last_updated": "2026-12-27 20:32:56",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-27 20:32:14",
-      "message": "[PROCESSING] Analyzing: Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)..."
-    },
     {
       "timestamp": "2026-12-27 20:32:17",
       "message": "[SKIP] Irrelevant (AI Filter): Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-27 20:32:55",
       "message": "Reprocessing: Chinese podcast platform blocks Anthropic\u2019s \u2018aggressive\u2019 web crawlers, accusing it of double standards"
+    },
+    {
+      "timestamp": "2026-12-27 20:32:56",
+      "message": "[SKIP] Content too short: Chinese podcast platform block..."
     }
   ]
 }
