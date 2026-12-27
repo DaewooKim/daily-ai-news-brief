@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-27 23:47:10",
+  "last_updated": "2026-12-27 23:47:12",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-27 23:46:28",
-      "message": "[SKIP] Irrelevant (AI Filter): Trump says he won't sign the chip export bill, which passed unanimously, because it does \"serious damage\" to US-China ties, but will let it move forward (Kevin Liptak/CNN)"
-    },
     {
       "timestamp": "2026-12-27 23:46:30",
       "message": "[PROCESSING] Analyzing: Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan \"inevitable\", days after he said he'd sign it (Alex Isenstadt/Axios)..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-27 23:47:10",
       "message": "Reprocessing: Google rolls out safeguards to stop Gemini from being used to break cryptography"
+    },
+    {
+      "timestamp": "2026-12-27 23:47:12",
+      "message": "[SKIP] Content too short: Google rolls out safeguards to..."
     }
   ]
 }
