@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-28 01:57:00",
+  "last_updated": "2026-12-28 01:57:02",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-28 01:56:19",
-      "message": "[PROCESSING] Analyzing: Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)..."
-    },
     {
       "timestamp": "2026-12-28 01:56:21",
       "message": "[SKIP] Irrelevant (AI Filter): Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-28 01:57:00",
       "message": "Reprocessing: Google rolls out safeguards to stop Gemini from being used to break cryptography"
+    },
+    {
+      "timestamp": "2026-12-28 01:57:02",
+      "message": "[SKIP] Content too short: Google rolls out safeguards to..."
     }
   ]
 }
