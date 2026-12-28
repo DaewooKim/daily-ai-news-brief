@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-28 13:47:44",
+  "last_updated": "2026-12-28 13:47:46",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-28 13:46:47",
-      "message": "Fetching RSS feeds..."
-    },
     {
       "timestamp": "2026-12-28 13:46:59",
       "message": "Found 87 articles within the last 5 days. Starting processing..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-28 13:47:44",
       "message": "[PROCESSING] Analyzing: Jensen Huang and the dark side of the founder myth..."
+    },
+    {
+      "timestamp": "2026-12-28 13:47:46",
+      "message": "[SKIP] Irrelevant (AI Filter): Jensen Huang and the dark side of the founder myth"
     }
   ]
 }
