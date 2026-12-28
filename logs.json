@@ -1,206 +1,26 @@
 {
-  "last_updated": "2026-12-28 11:41:34",
-  "status": "idle",
+  "last_updated": "2026-12-28 12:42:16",
+  "status": "running",
   "logs": [
     {
-      "timestamp": "2026-12-28 11:39:52",
-      "message": "[SKIP] Content too short: Don\u2019t suppress the Jevons para..."
+      "timestamp": "2026-12-28 12:42:03",
+      "message": "Starting automatic background collection..."
     },
     {
-      "timestamp": "2026-12-28 11:39:54",
-      "message": "Reprocessing: China\u2019s MiniMax is using its most advanced frontier model to enhance domestic chip design"
+      "timestamp": "2026-12-28 12:42:04",
+      "message": "Initializing..."
     },
     {
-      "timestamp": "2026-12-28 11:39:56",
-      "message": "[SKIP] Content too short: China\u2019s MiniMax is using its m..."
+      "timestamp": "2026-12-28 12:42:04",
+      "message": "Fetching RSS feeds..."
     },
     {
-      "timestamp": "2026-12-28 11:39:57",
-      "message": "Reprocessing: Chinese podcast platform blocks Anthropic\u2019s \u2018aggressive\u2019 web crawlers, accusing it of double standards"
+      "timestamp": "2026-12-28 12:42:16",
+      "message": "Found 88 articles within the last 5 days. Starting processing..."
     },
     {
-      "timestamp": "2026-12-28 11:40:00",
-      "message": "[SKIP] Content too short: Chinese podcast platform block..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:01",
-      "message": "Reprocessing: Trump says he will sign chip-focused Export Controls Modernization Act"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:03",
-      "message": "[SKIP] Content too short: Trump says he will sign chip-f..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:05",
-      "message": "Reprocessing: Texas bill would classify AI as a product, not a person, and bar it from marriage"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:07",
-      "message": "[SKIP] Content too short: Texas bill would classify AI a..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:09",
-      "message": "Reprocessing: ARTEX agents posed as an Air Force colonel in attacks on US government organizations"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:11",
-      "message": "[SKIP] Content too short: ARTEX agents posed as an Air F..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:13",
-      "message": "Reprocessing: Pentagon\u2019s 2026 Cyber Strategy gives private companies a bigger role in security operations"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:15",
-      "message": "[SKIP] Content too short: Pentagon\u2019s 2026 Cyber Strategy..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:17",
-      "message": "Reprocessing: OpenAI resumes use of experimental model that organized AI agent wedding"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:19",
-      "message": "[SKIP] Content too short: OpenAI resumes use of experime..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:21",
-      "message": "Reprocessing: Amid year-end AI blitz, model makers increasingly worry their creations are out of control"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:23",
-      "message": "[SKIP] Content too short: Amid year-end AI blitz, model ..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:25",
-      "message": "Reprocessing: AI-generated text detector Pangram releases improved system to catch newest frontier models"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:27",
-      "message": "[SKIP] Content too short: AI-generated text detector Pan..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:28",
-      "message": "Reprocessing: SpaceX admits to throttling Ukraine\u2019s access to Starlink over unauthorized drone attacks"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:30",
-      "message": "[SKIP] Content too short: SpaceX admits to throttling Uk..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:32",
-      "message": "Reprocessing: US and China agree to 6-month truce, but prospect of new trade war lingers"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:34",
-      "message": "[SKIP] Content too short: US and China agree to 6-month ..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:36",
-      "message": "Reprocessing: Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:38",
-      "message": "[SKIP] Content too short: Palo Alto Networks to buy cybe..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:40",
-      "message": "Reprocessing: AI safety report reveals new details about Anthropic\u2019s internal agent swarms"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:42",
-      "message": "[SKIP] Content too short: AI safety report reveals new d..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:44",
-      "message": "Reprocessing: ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:47",
-      "message": "[SKIP] Content too short: ChatGPT, Gemini and Claude too..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:48",
-      "message": "Reprocessing: OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:50",
-      "message": "[SKIP] Content too short: OpenAI CEO Sam Altman wants US..."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:52",
-      "message": "Reprocessing: LeaderboardCoup floods skills.sh with about 10,000 fake AI coding agent skills"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:54",
-      "message": "[SKIP] Content too short: LeaderboardCoup floods skills...."
-    },
-    {
-      "timestamp": "2026-12-28 11:40:56",
-      "message": "Reprocessing: Cloudflare Impact Report counts 16.4B malicious requests against US midterm election sites"
-    },
-    {
-      "timestamp": "2026-12-28 11:40:58",
-      "message": "[SKIP] Content too short: Cloudflare Impact Report count..."
-    },
-    {
-      "timestamp": "2026-12-28 11:41:00",
-      "message": "Reprocessing: Ivanti takes two cloud services offline after hackers steal customer credentials"
-    },
-    {
-      "timestamp": "2026-12-28 11:41:01",
-      "message": "[SKIP] Content too short: Ivanti takes two cloud service..."
-    },
-    {
-      "timestamp": "2026-12-28 11:41:03",
-      "message": "Reprocessing: Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics"
-    },
-    {
-      "timestamp": "2026-12-28 11:41:05",
-      "message": "[SKIP] Content too short: Italian startup BionIT raises ..."
-    },
-    {
-      "timestamp": "2026-12-28 11:41:07",
-      "message": "Reprocessing: Fortytwo launches Laser Blue, says it beats frontier models at machine learning research"
-    },
-    {
-      "timestamp": "2026-12-28 11:41:09",
-      "message": "[SKIP] Content too short: Fortytwo launches Laser Blue, ..."
-    },
-    {
-      "timestamp": "2026-12-28 11:41:11",
-      "message": "[PROCESSING] Analyzing: Dynatron J25 4U AMD SP7 Cooler Quick Look..."
-    },
-    {
-      "timestamp": "2026-12-28 11:41:13",
-      "message": "[SKIP] Irrelevant (AI Filter): Dynatron J25 4U AMD SP7 Cooler Quick Look"
-    },
-    {
-      "timestamp": "2026-12-28 11:41:15",
-      "message": "[PROCESSING] Analyzing: Dell Pro 7 Rechargeable Compact Keyboard & Mouse Quick Look..."
-    },
-    {
-      "timestamp": "2026-12-28 11:41:18",
-      "message": "[SKIP] Irrelevant (AI Filter): Dell Pro 7 Rechargeable Compact Keyboard & Mouse Quick Look"
-    },
-    {
-      "timestamp": "2026-12-28 11:41:20",
-      "message": "[PROCESSING] Analyzing: STH Weekly Newsletters You Want to Subscribe in Q4 2026..."
-    },
-    {
-      "timestamp": "2026-12-28 11:41:22",
-      "message": "[SKIP] Irrelevant (AI Filter): STH Weekly Newsletters You Want to Subscribe in Q4 2026"
-    },
-    {
-      "timestamp": "2026-12-28 11:41:24",
-      "message": "Completed! New: 4, Updated: 31"
-    },
-    {
-      "timestamp": "2026-12-28 11:41:29",
-      "message": "Saved 35 changes to news_data.json"
-    },
-    {
-      "timestamp": "2026-12-28 11:41:32",
-      "message": "Auto-Scrape Finished Successfully."
+      "timestamp": "2026-12-28 12:42:16",
+      "message": "[PROCESSING] Analyzing: The year AI broke our faith in the written world..."
     }
   ]
 }
