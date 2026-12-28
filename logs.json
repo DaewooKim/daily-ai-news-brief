@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-28 04:06:21",
+  "last_updated": "2026-12-28 04:06:22",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-28 04:05:38",
-      "message": "[PROCESSING] Analyzing: ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch (Juro Osawa/The Information)..."
-    },
     {
       "timestamp": "2026-12-28 04:05:41",
       "message": "[SKIP] Irrelevant (AI Filter): ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch (Juro Osawa/The Information)"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-28 04:06:21",
       "message": "Reprocessing: Trump flip-flops on chip export bill, says he won\u2019t sign it after all, but will allow it to become law"
+    },
+    {
+      "timestamp": "2026-12-28 04:06:22",
+      "message": "[SKIP] Content too short: Trump flip-flops on chip expor..."
     }
   ]
 }
