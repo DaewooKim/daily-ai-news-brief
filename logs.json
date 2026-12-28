@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-28 01:57:12",
+  "last_updated": "2026-12-28 01:57:14",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-28 01:56:34",
-      "message": "[PROCESSING] Analyzing: SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)..."
-    },
     {
       "timestamp": "2026-12-28 01:56:38",
       "message": "[SUCCESS] Processed: SK hynix, \uc0bc\uc131\uacfc\uc758 \uacbd\uc7c1\uc774 \uc2ec\ud654\ub418\ub294 \uac00\uc6b4\ub370 \ucc28\uc138\ub300 HBM\uc778 32GB HBM4E\ub97c \uacc4\ud68d\ubcf4\ub2e4 \uc55e\uc11c \uc591\uc0b0 \uc2dc\uc791\n  > Summary: SK hynix\uac00 \uc0bc\uc131\uacfc\uc758 \uacbd\uc7c1\uc774 \uce58\uc5f4\ud574\uc9c0\ub294 \uac00\uc6b4\ub370 8\uce35 \uad6c\uc870\uc758 32GB HBM4E\ub97c \uc608\uc0c1..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-28 01:57:12",
       "message": "[SKIP] Content too short: China\u2019s MiniMax is using its m..."
+    },
+    {
+      "timestamp": "2026-12-28 01:57:14",
+      "message": "Reprocessing: Chinese podcast platform blocks Anthropic\u2019s \u2018aggressive\u2019 web crawlers, accusing it of double standards"
     }
   ]
 }
