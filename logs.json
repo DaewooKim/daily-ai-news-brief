@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-28 09:29:31",
+  "last_updated": "2026-12-28 09:29:33",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-28 09:28:45",
-      "message": "[SUCCESS] Processed: \uc2e4\ub9ac\ucf58 \ud339\uc5d0\uc11c AI \uacf5\uc7a5\uc73c\ub85c: \ubb34\uc5b4\uc758 \ubc95\uce59\uacfc \uc790\ubcf8 \uad50\uccb4\uc758 \uacbd\uc81c\ud559\n  > Summary: \uc774 \uae30\uc0ac\ub294 \uc778\ud154\uc774 2002\ub144 300mm \uc6e8\uc774\ud37c \uc81c\uc870\ub85c \uc804\ud658\ud55c \uacbd\ud5d8\uc744 \uae30\ubc18\uc73c\ub85c, \uc81c\uc870 \ube44\uc6a9\uacfc..."
-    },
     {
       "timestamp": "2026-12-28 09:28:47",
       "message": "[PROCESSING] Analyzing: What Do You Want to Build This Holiday?..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-28 09:29:31",
       "message": "[PROCESSING] Analyzing: Trump says he won't sign the chip export bill, which passed unanimously, because it does \"serious damage\" to US-China ties, but will let it move forward (Kevin Liptak/CNN)..."
+    },
+    {
+      "timestamp": "2026-12-28 09:29:33",
+      "message": "[SKIP] Irrelevant (AI Filter): Trump says he won't sign the chip export bill, which passed unanimously, because it does \"serious damage\" to US-China ties, but will let it move forward (Kevin Liptak/CNN)"
     }
   ]
 }
