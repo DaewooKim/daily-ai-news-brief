@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-28 19:11:51",
+  "last_updated": "2026-12-28 19:11:53",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-28 19:10:55",
-      "message": "Fetching RSS feeds..."
-    },
     {
       "timestamp": "2026-12-28 19:11:07",
       "message": "Found 83 articles within the last 5 days. Starting processing..."
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-28 19:11:51",
       "message": "[PROCESSING] Analyzing: MacDermid Alpha Brings SiC, GaN Packaging Materials to India..."
+    },
+    {
+      "timestamp": "2026-12-28 19:11:53",
+      "message": "[SKIP] Irrelevant (AI Filter): MacDermid Alpha Brings SiC, GaN Packaging Materials to India"
     }
   ]
 }
