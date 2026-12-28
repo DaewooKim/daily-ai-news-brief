@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-28 21:22:51",
+  "last_updated": "2026-12-28 21:22:53",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-28 21:22:01",
-      "message": "[PROCESSING] Analyzing: An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)..."
-    },
     {
       "timestamp": "2026-12-28 21:22:04",
       "message": "[SKIP] Irrelevant (AI Filter): An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-28 21:22:51",
       "message": "[SUCCESS] Processed: Aptiv, Nvidia, \ubb3c\ub9ac\uc801 AI\ub97c \uc704\ud55c \ud611\uc5c5 \ud655\ub300\n  > Summary: Aptiv\ub294 Nvidia\uc640\uc758 \ud611\uc5c5\uc744 \ud655\ub300\ud558\uc5ec \ubb3c\ub9ac\uc801 AI \uc2dc\uc2a4\ud15c\uc758 \uc0c1\uc6a9 \ubc30\ud3ec\ub97c \uc9c0\uc6d0\ud569\ub2c8\ub2e4...."
+    },
+    {
+      "timestamp": "2026-12-28 21:22:53",
+      "message": "Reprocessing: Can RISC-V MCUs Meet Functional Safety Requirements in Automotive Systems?"
     }
   ]
 }
