@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-28 21:22:01",
+  "last_updated": "2026-12-28 21:22:04",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-28 21:21:15",
-      "message": "[PROCESSING] Analyzing: The latest Yoto Mini is my kid\u2019s favorite (and only) gadget..."
-    },
     {
       "timestamp": "2026-12-28 21:21:17",
       "message": "[SKIP] Irrelevant (AI Filter): The latest Yoto Mini is my kid\u2019s favorite (and only) gadget"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-28 21:22:01",
       "message": "[PROCESSING] Analyzing: An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)..."
+    },
+    {
+      "timestamp": "2026-12-28 21:22:04",
+      "message": "[SKIP] Irrelevant (AI Filter): An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)"
     }
   ]
 }
