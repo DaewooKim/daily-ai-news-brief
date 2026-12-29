@@ -1,11 +1,7 @@
 {
-  "last_updated": "2026-12-29 01:43:41",
+  "last_updated": "2026-12-29 01:43:43",
   "status": "running",
   "logs": [
-    {
-      "timestamp": "2026-12-29 01:42:55",
-      "message": "[PROCESSING] Analyzing: Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge)..."
-    },
     {
       "timestamp": "2026-12-29 01:42:58",
       "message": "[SKIP] Irrelevant (AI Filter): Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge)"
@@ -81,6 +77,10 @@
     {
       "timestamp": "2026-12-29 01:43:41",
       "message": "Reprocessing: Donut Robotics to show off a humanoid robot users control with their brain waves"
+    },
+    {
+      "timestamp": "2026-12-29 01:43:43",
+      "message": "[SKIP] Content too short: Donut Robotics to show off a h..."
     }
   ]
 }
